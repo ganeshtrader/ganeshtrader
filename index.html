@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ganesh Trader - Price Action & Intraday Trading Academy</title>
+  <meta name="description" content="Master stock market price action, support & resistance, and risk management with Ganesh Trader. Free trading education and interactive chart simulator.">
+  <link rel="icon" type="image/jpeg" href="images/ganesh_trader_profile.jpg">
+  <link rel="apple-touch-icon" href="images/ganesh_trader_profile.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Custom Navigation Bar -->
+  <header class="header">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <div class="nav-logo-wrapper">
+          <img src="images/ganesh_trader_profile.jpg" alt="Ganesh Trader Avatar" class="nav-logo-img">
+        </div>
+        <span>Ganesh <span style="color:var(--emerald-primary);">Trader</span></span>
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#learn" class="active">Learn</a></li>
+        <li><a href="#simulator-section">Practice Chart</a></li>
+        <li><a href="#join">Join Community</a></li>
+        <li><a href="#about">About Ganesh</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-wrapper">
+
+    <!-- Unique Custom Hero Profile Card -->
+    <section class="hero-card-unique">
+      <div class="avatar-container">
+        <div class="avatar-frame">
+          <img src="images/ganesh_trader_profile.jpg" alt="Ganesh Trader Portrait">
+        </div>
+        <div class="status-pill">
+          <span class="status-dot"></span> Active Mentor
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="location-tag">IN KARIMNAGAR, TELANGANA</div>
+        <h1 class="hero-title">Ganesh Trader</h1>
+        <div class="hero-role">Full-Time Price Action & Intraday Trader</div>
+        <p class="hero-description">
+          Teaching traders to think clearly, manage risk, and trade with confidence — completely free.
+        </p>
+      </div>
+    </section>
+
+    <!-- Custom 4-Column Stat Bar (2+ Years Experience) -->
+    <section class="stats-grid">
+      <div class="stat-card-custom">
+        <div class="stat-number">2+</div>
+        <div class="stat-label">Years Market Exp.</div>
+      </div>
+
+      <div class="stat-card-custom">
+        <div class="stat-number">2024</div>
+        <div class="stat-label">Full-Time Since</div>
+      </div>
+
+      <div class="stat-card-custom">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Free Knowledge</div>
+      </div>
+
+      <div class="stat-card-custom">
+        <div class="stat-number">₹0</div>
+        <div class="stat-label">Paid Courses</div>
+      </div>
+    </section>
+
+    <!-- Learn Curriculum Pathway Grid -->
+    <section id="learn" style="margin-bottom: 4rem;">
+      <div class="sec-header">
+        <span class="sec-tag">Structured Learning Path</span>
+        <h2 class="sec-title">Core Trading Modules</h2>
+        <p class="sec-desc">
+          Arranged in learning order — start from the top and work your way down, or jump to any topic you need.
+        </p>
+      </div>
+
+      <div class="learn-grid-custom">
+        
+        <!-- Module 1 -->
+        <div class="learn-card-custom">
+          <div>
+            <div class="badge-pill-custom">• BEGINNER MODULE</div>
+            <h3 class="card-title-custom">Trading Basics</h3>
+            <p class="card-desc-custom">
+              Learn the core foundations of trading — from reading charts to understanding how markets really move.
+            </p>
+
+            <ul class="bullet-list-custom">
+              <li><span class="bullet-icon">⚡</span> Market structure & trends</li>
+              <li><span class="bullet-icon">⚡</span> Support & resistance levels</li>
+              <li><span class="bullet-icon">⚡</span> Spot vs Futures trading</li>
+              <li><span class="bullet-icon">⚡</span> Candlestick patterns</li>
+            </ul>
+          </div>
+
+          <button class="card-action-btn" onclick="openTopicModal('candlestick-anatomy')">
+            Explore Module →
+          </button>
+        </div>
+
+        <!-- Module 2 -->
+        <div class="learn-card-custom">
+          <div>
+            <div class="badge-pill-custom">• BEGINNER MODULE</div>
+            <h3 class="card-title-custom">Risk Management</h3>
+            <p class="card-desc-custom">
+              The most important skill in trading. Learn to protect capital and stay in the game long-term.
+            </p>
+
+            <ul class="bullet-list-custom">
+              <li><span class="bullet-icon">⚡</span> Position sizing & stop loss</li>
+              <li><span class="bullet-icon">⚡</span> Risk-reward ratio</li>
+              <li><span class="bullet-icon">⚡</span> Money management rules</li>
+              <li><span class="bullet-icon">⚡</span> Trading psychology</li>
+            </ul>
+          </div>
+
+          <button class="card-action-btn" onclick="openTopicModal('risk-management')">
+            Explore Module →
+          </button>
+        </div>
+
+        <!-- Module 3 -->
+        <div class="learn-card-custom">
+          <div>
+            <div class="badge-pill-custom">• BEGINNER MODULE</div>
+            <h3 class="card-title-custom">Market Structure</h3>
+            <p class="card-desc-custom">
+              The operating system every strategy runs on. Learn to read trends, swing points, and structural breaks like a pro.
+            </p>
+
+            <ul class="bullet-list-custom">
+              <li><span class="bullet-icon">⚡</span> Higher Highs & Higher Lows</li>
+              <li><span class="bullet-icon">⚡</span> Lower Highs & Lower Lows</li>
+              <li><span class="bullet-icon">⚡</span> Break of Structure (BOS)</li>
+              <li><span class="bullet-icon">⚡</span> Multi-timeframe structure</li>
+            </ul>
+          </div>
+
+          <button class="card-action-btn" onclick="openTopicModal('trends-structure')">
+            Explore Module →
+          </button>
+        </div>
+
+        <!-- Module 4 -->
+        <div class="learn-card-custom">
+          <div>
+            <div class="badge-pill-custom">• BEGINNER MODULE</div>
+            <h3 class="card-title-custom">Price Action & Candlesticks</h3>
+            <p class="card-desc-custom">
+              Trade naked charts without lagging indicators. Master every candlestick pattern and high probability setup.
+            </p>
+
+            <ul class="bullet-list-custom">
+              <li><span class="bullet-icon">⚡</span> Candlestick anatomy & strength</li>
+              <li><span class="bullet-icon">⚡</span> Bullish & bearish reversal patterns</li>
+              <li><span class="bullet-icon">⚡</span> Inside bar & pin bar setups</li>
+              <li><span class="bullet-icon">⚡</span> Pattern strength table</li>
+            </ul>
+          </div>
+
+          <button class="card-action-btn" onclick="openTopicModal('candlestick-anatomy')">
+            Explore Module →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Interactive Support & Resistance Chart Practice Simulator -->
+    <section id="simulator-section" style="margin-bottom: 4rem;">
+      <div class="sec-header">
+        <span class="sec-tag">Hands-On Practice</span>
+        <h2 class="sec-title">Support & Resistance Practice Simulator</h2>
+        <p class="sec-desc">Click directly on the chart to draw Support (Green) or Resistance (Red) levels on live price candles!</p>
+      </div>
+
+      <div class="sim-container-custom">
+        <div class="sim-controls-bar">
+          <div class="sim-btn-group">
+            <button class="sim-btn active" onclick="simInstance.setDrawMode('support')">🟢 Draw Support</button>
+            <button class="sim-btn" onclick="simInstance.setDrawMode('resistance')">🔴 Draw Resistance</button>
+            <button class="sim-btn" onclick="simInstance.setDrawMode('clear')">🗑️ Clear Lines</button>
+          </div>
+
+          <div class="sim-btn-group">
+            <span style="font-size:0.8rem; color:var(--text-muted); align-self:center;">Preset Trends:</span>
+            <button class="sim-btn" onclick="simInstance.setPattern('uptrend')">📈 Uptrend</button>
+            <button class="sim-btn" onclick="simInstance.setPattern('range')">↔️ Range</button>
+            <button class="sim-btn" onclick="simInstance.setPattern('breakout')">🚀 Breakout</button>
+          </div>
+        </div>
+
+        <canvas id="chartCanvas"></canvas>
+
+        <div class="sim-alert-box">
+          <span id="simInfoText">Click on the chart to place Support or Resistance lines and observe price reactions.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Community Section -->
+    <section id="join" style="margin-bottom: 4rem;">
+      <div class="sec-header">
+        <span class="sec-tag">Trader Network</span>
+        <h2 class="sec-title">Join Ganesh Trader Community</h2>
+        <p class="sec-desc">Get daily price action breakdowns and discipline tips directly from Ganesh.</p>
+      </div>
+
+      <div style="max-width:480px; margin:0 auto;">
+        <div style="background:var(--bg-card); border:1px solid var(--border-subtle); border-radius:16px; padding:2rem; text-align:center;">
+          <!-- Instagram SVG Logo -->
+          <div style="margin-bottom:1rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 24 24" fill="none">
+              <defs>
+                <radialGradient id="ig-grad" cx="30%" cy="107%" r="150%">
+                  <stop offset="0%" stop-color="#fdf497"/>
+                  <stop offset="5%" stop-color="#fdf497"/>
+                  <stop offset="45%" stop-color="#fd5949"/>
+                  <stop offset="60%" stop-color="#d6249f"/>
+                  <stop offset="90%" stop-color="#285AEB"/>
+                </radialGradient>
+              </defs>
+              <rect width="24" height="24" rx="6" ry="6" fill="url(#ig-grad)"/>
+              <circle cx="12" cy="12" r="4.2" stroke="white" stroke-width="1.8" fill="none"/>
+              <circle cx="17.5" cy="6.5" r="1.1" fill="white"/>
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5" ry="5" stroke="white" stroke-width="1.6" fill="none"/>
+            </svg>
+          </div>
+          <h3 style="font-size:1.3rem; margin-bottom:0.5rem; font-family:var(--font-heading);">Instagram</h3>
+          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:1.5rem;">Follow @ganesh_trades for daily reel breakdowns, price action charts, and trading tips.</p>
+          <a href="https://www.instagram.com/ganesh_trades/" target="_blank" rel="noopener noreferrer" class="btn-primary-custom" style="background:linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color:#fff; border:none; display:inline-block;">Follow @ganesh_trades →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" style="margin-bottom: 4rem;">
+      <div class="sec-header">
+        <span class="sec-tag">About Me</span>
+        <h2 class="sec-title">About Ganesh</h2>
+      </div>
+
+      <div style="background:var(--bg-card); border:1px solid var(--border-subtle); border-radius:16px; padding:2.5rem; max-width:600px; margin:0 auto;">
+
+        <!-- Name + title -->
+        <div style="margin-bottom:1.75rem; text-align:center;">
+          <h3 style="font-size:1.6rem; font-family:var(--font-heading); color:var(--text-primary); margin-bottom:0.3rem;">Ganesh</h3>
+          <span style="font-size:0.9rem; color:var(--emerald-primary); font-weight:600; letter-spacing:0.05em; text-transform:uppercase;">Entrepreneur</span>
+        </div>
+
+        <!-- Bio lines -->
+        <ul style="list-style:none; padding:0; margin:0 0 2rem; display:flex; flex-direction:column; gap:0.9rem;">
+          <li style="display:flex; align-items:center; gap:0.75rem; color:var(--text-secondary); font-size:0.98rem;">
+            <span style="font-size:1.4rem;">📈</span>
+            <span>Intraday Trader</span>
+          </li>
+          <li style="display:flex; align-items:center; gap:0.75rem; color:var(--text-secondary); font-size:0.98rem;">
+            <span style="font-size:1.4rem;">📊</span>
+            <span>Technical Analysis &nbsp;|&nbsp; Price Action &nbsp;|&nbsp; Volume</span>
+          </li>
+          <li style="display:flex; align-items:center; gap:0.75rem; font-size:0.98rem;">
+            <span style="font-size:1.4rem;">🎯</span>
+            <span style="background:linear-gradient(90deg, var(--emerald-primary), var(--amber-primary)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; font-weight:700;">Towards my 1 CR Journey</span>
+          </li>
+          <li style="display:flex; align-items:center; gap:0.75rem; color:var(--text-secondary); font-size:0.98rem;">
+            <span style="font-size:1.4rem;">📉</span>
+            <span>Bitcoin &nbsp;|&nbsp; Gold</span>
+          </li>
+          <li style="display:flex; align-items:center; gap:0.75rem; color:var(--text-secondary); font-size:0.98rem;">
+            <span style="font-size:1.4rem;">📊</span>
+            <span>Founder &nbsp;
+              <a href="https://www.instagram.com/ganesh_trades/" target="_blank" rel="noopener noreferrer"
+                style="color:var(--emerald-primary); font-weight:600; text-decoration:none;">@ganesh_trades</a>
+            </span>
+          </li>
+        </ul>
+
+        <!-- CTA -->
+        <div style="text-align:center;">
+          <a href="https://www.instagram.com/ganesh_trades/" target="_blank" rel="noopener noreferrer"
+            class="btn-primary-custom"
+            style="background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color:#fff; border:none; display:inline-block;">
+            Follow on Instagram →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Contact Us Section ===== -->
+    <section id="contact" style="margin-bottom: 4rem;">
+      <div class="sec-header">
+        <span class="sec-tag">Get In Touch</span>
+        <h2 class="sec-title">Contact Us</h2>
+        <p class="sec-desc">Have a question or want to collaborate? Drop a message — Ganesh reads every one.</p>
+      </div>
+
+      <div style="max-width:600px; margin:0 auto;">
+        <form id="contactForm" style="background:var(--bg-card); border:1px solid var(--border-subtle); border-radius:16px; padding:2.5rem; display:flex; flex-direction:column; gap:1.25rem;">
+
+          <!-- Name -->
+          <div style="display:flex; flex-direction:column; gap:0.4rem;">
+            <label for="contact-name" style="font-size:0.85rem; font-weight:600; color:var(--text-secondary); letter-spacing:0.04em;">YOUR NAME</label>
+            <input id="contact-name" name="name" type="text" placeholder="e.g. Ravi Kumar" required
+              style="background:#0d1117; border:1px solid var(--border-subtle); border-radius:10px; padding:0.85rem 1rem; color:var(--text-primary); font-size:0.97rem; outline:none; transition:border 0.25s;"
+              onfocus="this.style.borderColor='var(--emerald-primary)'" onblur="this.style.borderColor='var(--border-subtle)'">
+          </div>
+
+          <!-- Email -->
+          <div style="display:flex; flex-direction:column; gap:0.4rem;">
+            <label for="contact-email" style="font-size:0.85rem; font-weight:600; color:var(--text-secondary); letter-spacing:0.04em;">EMAIL ADDRESS</label>
+            <input id="contact-email" name="email" type="email" placeholder="e.g. ravi@email.com" required
+              style="background:#0d1117; border:1px solid var(--border-subtle); border-radius:10px; padding:0.85rem 1rem; color:var(--text-primary); font-size:0.97rem; outline:none; transition:border 0.25s;"
+              onfocus="this.style.borderColor='var(--emerald-primary)'" onblur="this.style.borderColor='var(--border-subtle)'">
+          </div>
+
+          <!-- Subject -->
+          <div style="display:flex; flex-direction:column; gap:0.4rem;">
+            <label for="contact-subject" style="font-size:0.85rem; font-weight:600; color:var(--text-secondary); letter-spacing:0.04em;">SUBJECT</label>
+            <select id="contact-subject" name="subject"
+              style="background:#0d1117; border:1px solid var(--border-subtle); border-radius:10px; padding:0.85rem 1rem; color:var(--text-primary); font-size:0.97rem; outline:none; transition:border 0.25s; cursor:pointer;"
+              onfocus="this.style.borderColor='var(--emerald-primary)'" onblur="this.style.borderColor='var(--border-subtle)'">
+              <option value="Trading Query">📈 Trading Query</option>
+              <option value="Collaboration">🤝 Collaboration</option>
+              <option value="Course / Mentorship">🎓 Course / Mentorship</option>
+              <option value="General">💬 General</option>
+            </select>
+          </div>
+
+          <!-- Message -->
+          <div style="display:flex; flex-direction:column; gap:0.4rem;">
+            <label for="contact-message" style="font-size:0.85rem; font-weight:600; color:var(--text-secondary); letter-spacing:0.04em;">MESSAGE</label>
+            <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required
+              style="background:#0d1117; border:1px solid var(--border-subtle); border-radius:10px; padding:0.85rem 1rem; color:var(--text-primary); font-size:0.97rem; outline:none; resize:vertical; font-family:inherit; transition:border 0.25s;"
+              onfocus="this.style.borderColor='var(--emerald-primary)'" onblur="this.style.borderColor='var(--border-subtle)'"></textarea>
+          </div>
+
+          <!-- Submit -->
+          <button id="contactSubmitBtn" type="submit"
+            style="background:linear-gradient(135deg, var(--emerald-primary), #059669); color:#000; font-weight:700; font-size:1rem; border:none; border-radius:10px; padding:1rem; cursor:pointer; transition:opacity 0.2s, transform 0.15s; font-family:var(--font-heading);"
+            onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'"
+            onmousedown="this.style.transform='scale(0.98)'" onmouseup="this.style.transform='scale(1)'">
+            Send Message 🚀
+          </button>
+
+        </form>
+
+        <!-- Toast Notification -->
+        <div id="contactToast" style="display:none; margin-top:1rem; padding:1rem 1.25rem; border-radius:10px; font-size:0.95rem; font-weight:600; text-align:center;"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Backdrop -->
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕</button>
+      <h3 id="modalTitle" class="sec-title" style="margin-bottom:1rem; color:var(--emerald-primary);">Topic Details</h3>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 Ganesh</p>
+  </footer>
+
+  <script src="js/chart-sim.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
